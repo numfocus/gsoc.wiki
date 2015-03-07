@@ -1,3 +1,3 @@
 Welcome to the gsoc wiki!
 
-[[GSOC2015]]
+[[GSOC 2015]]
