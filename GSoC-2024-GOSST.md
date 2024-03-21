@@ -24,6 +24,7 @@ Associated Code:
  - https://github.com/weecology/deepforest
  - https://github.com/weecology/retriever
  - https://github.com/jupyterlab/jupyterlab
+ - https://github.com/spyder-ide/spyder
 
 #### Degree of difficulty
 
